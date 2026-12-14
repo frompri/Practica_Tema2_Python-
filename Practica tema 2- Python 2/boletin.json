@@ -1,0 +1,10 @@
+{
+    "grupo": "2º DAW",
+    "nota_minima": 5,
+    "calificaciones": {
+        "EXP001": 8.33,
+        "EXP002": 4.17,
+        "EXP003": 6.17,
+        "EXP004": 4.17
+    }
+}

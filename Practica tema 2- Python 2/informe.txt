@@ -1,0 +1,7 @@
+INFORME DEL GRUPO 2º DAW
+Número de alumnos: 4
+[EXP001] Lucía Martín (lucia@correo.com) - Media: 8.33
+[EXP002] Marcos Peña (marcos@correo.com) - Media: 4.17
+[EXP003] Sofía Núñez (sofia@correo.com) - Media: 6.17
+[EXP004] Javier Gómez (javier@correo.com) - Media: 4.17
+Aprobados: 2
